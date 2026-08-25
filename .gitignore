@@ -216,3 +216,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Model data and generated artifacts
+soybean_dataset/
+soybean_yolo/
+soybean_raw/
+data/
+datasets/
+runs/
+*.pt
+*.onnx
